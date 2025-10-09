@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    {% load static %}
+<link rel="stylesheet" href="{% static 'all.css' %}">
+
+</head>
+<body>
+<center> <div class="name"> <h1>READ & ENJOY</h1></div></center>
+  
+  <div class="mar">
+    <div class="search">
+  <form method="get" action="" style="margin-top: 100px;">
+  <input type="text" name="q" placeholder="Search books..." value="{{ request.GET.q|default:'' }}" >
+  <button type="submit">Search</button>
+</form>
+    </div><br>
+
+
+
+
+ <div class="category-buttons">
+    {% for category in categories %}
+      <a href="{% url 'books_by_category' category.name %}">
+        <button>{{ category.name }}</button>
+      </a>
+    {% endfor %}
+  </div>
+  <div class="books-container">
+     {% for book in Book %}
+  <div class="books">
+    <h1>{{ book.title }}</h1>
+    {% if book.cover %}
+    <a href="{% url 'Book_details' book.id %}">
+      <img src="{{ book.cover.url }}" alt="Book cover" width="200"></a>
+    {% else %}
+      <p>No cover image</p>
+    {% endif %}
+    <p><h3>{{ book.author }}</h3> <br>{{ book.description|truncatewords:20 }} <br>{{ book.pages }}</p>
+  </div>
+      {% endfor %}
+  </div>
+</div>
+
+</body>
+    
+</html>

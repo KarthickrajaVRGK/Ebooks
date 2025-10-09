@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ book.title }}</title>
+    {% load static %}
+<link rel="stylesheet" href="{% static 'all.css' %}">
+
+</head>
+<body style="margin: 20px;">
+    <h1>{{ book.title }}</h1>
+    {% if book.cover %}
+        <img src="{{ book.cover.url }}" alt="Book cover" width="200">
+    {% endif %}
+    <p><strong>Author:</strong> {{ book.author }}</p>
+    <p><strong>Description:</strong> {{ book.description }}</p>
+    {% if book.document %}
+    <h2>Read Book</h2>
+<p><a href="{% url 'view_book_pdf' book.id %}" target="_blank">Open Book in New Tab</a></p>
+        <p><a href="{{ book.document.url }}" download>Download Book</a></p>
+    {% endif %}
+    <p><a href="{% url 'Book_list' %}">← Back to all books</a></p>
+</body>
+</html>

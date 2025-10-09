@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0%;
+  background-color: #F3E8FF; /* changed from #eef2f5 */
+}
+.name{
+  color: white;
+  background-color:  #E55B5B;
+  margin: 0%;
+  width: 20%;
+  z-index: 1000;
+border-radius: 8px;
+  margin-top: 0;
+}
+.search{
+  margin: 0%;
+ display: flex;
+ justify-content: flex-end;
+}
+.search input{
+  display: inline-block;
+  width: 260px;
+  height: 20px;
+  border-radius: 8px;
+}
+.search button{
+  background-color: #E55B5B;
+  border-radius: 8px;
+  padding: 2px;
+}
+.mar{
+  margin: 30px;
+}
+
+.category-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.category-buttons button {
+  padding: 10px 20px;
+  background-color: #FF6B6B; /* changed from #008080 */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+
+.category-buttons button:hover {
+  background-color: #E55B5B; /* hover effect for vibrant coral */
+}
+
+.books-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.books {
+  background-color: #FFFFFF; /* card color remains white */
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+}
+
+.books:hover {
+  box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+}
+
+.books img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.books h1 {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.books p {
+  font-size: 0.9em;
+  color: #555;
+}

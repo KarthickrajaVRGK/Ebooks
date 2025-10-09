@@ -1,0 +1,39 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django specific
+*.log
+*.pot
+*.pyc
+*.pyo
+*.db
+db.sqlite3
+media/
+staticfiles/
+.env
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE and editor folders
+.vscode/
+.idea/
+
+# Byte-compiled / build files
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Optional: Ignore migrations if you recreate them often
+# **/migrations/*.py
+# !**/migrations/__init__.py
